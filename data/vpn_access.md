@@ -1,0 +1,1 @@
+To request VPN access, employees must submit an IT access request, obtain manager approval, and complete MFA enrollment. Once approved, the service desk shares the VPN installation guide and profile configuration steps.

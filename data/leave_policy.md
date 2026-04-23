@@ -1,0 +1,1 @@
+Employees are eligible for 20 days of paid leave annually. Planned leave should be requested through the HR portal at least three business days before the start date. Emergency leave can be regularized after notifying the manager.

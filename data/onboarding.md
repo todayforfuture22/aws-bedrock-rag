@@ -1,0 +1,1 @@
+During the first week, new employees must complete identity verification, device setup, security awareness training, payroll enrollment, and benefits confirmation. Laptop hardening and endpoint protection are mandatory before production system access is granted.
